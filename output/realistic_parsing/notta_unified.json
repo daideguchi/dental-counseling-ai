@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "source_system": "notta",
+    "original_format": "csv",
+    "total_segments": 16,
+    "has_timestamps": true,
+    "has_speaker_labels": true,
+    "processing_timestamp": "2025-08-01T19:08:50.398080"
+  },
+  "conversation": [
+    {
+      "sequence": 1,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "おはようございます。田中さん、今日はどのような症状でいらっしゃいましたか？",
+      "timestamp_start": "00:00:05",
+      "timestamp_end": "00:00:08",
+      "duration": "00:00:03",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 2,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "実は、右上の奥歯が2週間ほど前から冷たいものを飲むとしみるんです。特に朝起きた時がひどくて。",
+      "timestamp_start": "00:00:08",
+      "timestamp_end": "00:00:15",
+      "duration": "00:00:07",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 3,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "なるほど。冷たいものでしみるということですね。痛みはどの程度でしょうか？",
+      "timestamp_start": "00:00:15",
+      "timestamp_end": "00:00:18",
+      "duration": "00:00:03",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 4,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "ズキズキするような痛みではなくて、キーンとしみる感じです。でも最近は何もしなくても少し違和感があります。",
+      "timestamp_start": "00:00:18",
+      "timestamp_end": "00:00:25",
+      "duration": "00:00:07",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 5,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "分かりました。では診察させていただきますね。お口を大きく開けてください。",
+      "timestamp_start": "00:00:25",
+      "timestamp_end": "00:00:29",
+      "duration": "00:00:04",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 6,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "右上の第一大臼歯に深いう蝕を認めますね。歯髄に近い部分まで進行しているようです。打診痛はありませんが、冷水痛が陽性です。",
+      "timestamp_start": "00:00:35",
+      "timestamp_end": "00:00:42",
+      "duration": "00:00:07",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 7,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "やっぱり虫歯でしたか。どのくらい悪いんでしょうか？",
+      "timestamp_start": "00:00:42",
+      "timestamp_end": "00:00:45",
+      "duration": "00:00:03",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 8,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "かなり深い虫歯ですが、神経はまだ生きているようです。ただし、放置すると神経まで達してしまう可能性があります。",
+      "timestamp_start": "00:00:45",
+      "timestamp_end": "00:00:52",
+      "duration": "00:00:07",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 9,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "治療はどのようになりますか？",
+      "timestamp_start": "00:00:52",
+      "timestamp_end": "00:00:54",
+      "duration": "00:00:02",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 10,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "虫歯の部分を削って、コンポジットレジンという白い詰め物で修復します。1回の治療で完了予定です。",
+      "timestamp_start": "00:00:54",
+      "timestamp_end": "00:01:01",
+      "duration": "00:00:07",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 11,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "痛みはありますか？",
+      "timestamp_start": "00:01:01",
+      "timestamp_end": "00:01:03",
+      "duration": "00:00:02",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 12,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "局所麻酔をしますので、治療中の痛みはほとんどありません。治療後も通常は痛みは出ませんが、万が一痛みが続く場合は神経の治療が必要になることもあります。",
+      "timestamp_start": "00:01:03",
+      "timestamp_end": "00:01:12",
+      "duration": "00:00:09",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 13,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "分かりました。いつ頃治療していただけますか？",
+      "timestamp_start": "00:01:12",
+      "timestamp_end": "00:01:15",
+      "duration": "00:00:03",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 14,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "来週の火曜日、2月2日の午前中はいかがでしょうか？",
+      "timestamp_start": "00:01:15",
+      "timestamp_end": "00:01:19",
+      "duration": "00:00:04",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 15,
+      "speaker": "patient",
+      "speaker_label": "Speaker 2",
+      "text": "はい、お願いします。",
+      "timestamp_start": "00:01:19",
+      "timestamp_end": "00:01:21",
+      "duration": "00:00:02",
+      "confidence_score": 0.92
+    },
+    {
+      "sequence": 16,
+      "speaker": "doctor",
+      "speaker_label": "Speaker 1",
+      "text": "それでは次回、CR充填を行います。治療時間は約1時間を予定しています。それまでは冷たいものは控えめにしてください。",
+      "timestamp_start": "00:01:21",
+      "timestamp_end": "00:01:28",
+      "duration": "00:00:07",
+      "confidence_score": 0.92
+    }
+  ],
+  "summary_data": {}
+}

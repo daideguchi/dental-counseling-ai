@@ -1,0 +1,81 @@
+{
+  "identification": {
+    "patient_name": "田中さん",
+    "doctor_name": "医師",
+    "confidence_patient": 0.99,
+    "confidence_doctor": 0.7,
+    "reasoning": "Speaker Aが『田中さん』と呼びかけているため、患者の名前は田中さんと特定できる。医師の名前は会話から明示的に読み取れないため、医師とする。"
+  },
+  "soap": {
+    "S": "右上の奥歯が2週間前から冷たいものを飲むと感じるしみることが主訴。朝起きた時が特に症状が強い。ズキズキする痛みではなく、キーンとしみる感じ。最近は何もしなくても少し違和感がある。",
+    "O": "右上第一大臼歯に深いう蝕を認める。歯髄に近い部分まで進行している。打診痛陰性。冷水痛陽性。",
+    "A": "深いう蝕。歯髄は現時点では生きていると推測される。しかし、放置すると歯髄炎に進行する可能性が高い。",
+    "P": "虫歯の部分を削り、コンポジットレジンで修復する治療を計画。1回の治療で完了予定。次回予約は2月2日（火）午前。",
+    "confidence": 0.98,
+    "key_points": [
+      "深いう蝕で歯髄に近接している",
+      "冷水痛陽性",
+      "コンポジットレジンによる修復を予定"
+    ]
+  },
+  "quality": {
+    "communication_quality": 0.8,
+    "patient_understanding": 0.85,
+    "doctor_explanation": 0.7,
+    "treatment_consent_likelihood": 0.9,
+    "improvement_suggestions": [
+      "患者の不安をより具体的に解消する説明が必要。例えば、神経まで達した場合の治療法やリスクについて説明する。",
+      "コンポジットレジン治療のメリット・デメリットを簡潔に説明する。",
+      "治療後のケア（ブラッシング方法など）について軽く触れる。",
+      "治療にかかる時間や費用について言及する。"
+    ],
+    "positive_aspects": [
+      "患者の症状を丁寧に聞き取っている。",
+      "診断結果を分かりやすく説明しようとしている（専門用語は避けられている）。",
+      "治療計画を具体的に提示している。",
+      "次回予約をスムーズに取れている。"
+    ]
+  },
+  "custom_analysis": {
+    "emotion_analysis": {
+      "patient_anxiety_level": 0.7,
+      "patient_trust_level": 0.7,
+      "doctor_empathy_score": 0.9,
+      "stress_indicators": [
+        "冷たいものがしみる痛み",
+        "虫歯の進行への不安",
+        "治療への時間的制約"
+      ],
+      "emotional_state": "やや不安だが、医師を信頼している",
+      "communication_comfort": 0.8
+    },
+    "treatment_assessment": {
+      "urgency_level": 0.7,
+      "pain_severity_estimated": 4,
+      "treatment_complexity": "低〜中程度",
+      "patient_compliance_prediction": 0.95,
+      "treatment_success_probability": 0.9
+    },
+    "risk_factors": [
+      "虫歯の進行による歯髄炎",
+      "治療遅延による更なる痛みや治療の複雑化",
+      "修復物の二次う蝕"
+    ],
+    "satisfaction_prediction": 0.9,
+    "follow_up_recommendations": [
+      "1週間後の経過確認（痛みや違和感の有無）",
+      "口腔衛生指導（ブラッシング方法、フロスの使用など）",
+      "次回治療予約時の確認（治療内容、スケジュール、費用など）"
+    ],
+    "clinical_insights": {
+      "patient_education_needs": [
+        "虫歯の予防方法",
+        "適切なブラッシング方法",
+        "定期検診の重要性"
+      ],
+      "communication_style_preference": "簡潔で分かりやすい説明を好む",
+      "decision_making_pattern": "医師の説明を聞き入れ、協力的"
+    }
+  },
+  "processed_at": "2025-01-26T10:30:00"
+}

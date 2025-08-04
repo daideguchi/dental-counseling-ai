@@ -1,0 +1,40 @@
+{
+  "generated_at": "2025-08-01T19:05:26.199064",
+  "summary": {
+    "total_sessions": 3,
+    "soap_generated": 3,
+    "reviewed_count": 0
+  },
+  "sessions": [
+    {
+      "session_id": "SESSION_b9eec9a3",
+      "patient_name": "山田次郎",
+      "doctor_name": "伊藤理事長",
+      "treatment_type": "インプラント相談",
+      "recording_time": "2025-01-26 14:02:00",
+      "conversation_count": 5,
+      "soap_status": "Generated",
+      "reviewed": false
+    },
+    {
+      "session_id": "SESSION_d41b6b15",
+      "patient_name": "佐藤花子",
+      "doctor_name": "原田医師",
+      "treatment_type": "定期検診",
+      "recording_time": "2025-01-26 11:01:00",
+      "conversation_count": 5,
+      "soap_status": "Generated",
+      "reviewed": false
+    },
+    {
+      "session_id": "SESSION_1d3126e9",
+      "patient_name": "田中太郎",
+      "doctor_name": "伊藤理事長",
+      "treatment_type": "カウンセリング",
+      "recording_time": "2025-01-26 10:31:00",
+      "conversation_count": 16,
+      "soap_status": "Generated",
+      "reviewed": false
+    }
+  ]
+}

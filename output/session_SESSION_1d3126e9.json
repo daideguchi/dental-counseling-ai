@@ -1,0 +1,118 @@
+{
+  "session_info": {
+    "session_id": "SESSION_1d3126e9",
+    "patient_id": "P12345",
+    "patient_name": "田中太郎",
+    "doctor_id": "D001",
+    "doctor_name": "伊藤理事長",
+    "recording_time": "2025-01-26 10:31:00",
+    "treatment_type": "カウンセリング"
+  },
+  "conversation": [
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "おはようございます。田中さん、今日はどのような症状でいらっしゃいましたか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "おはようございます。実は、右上の奥歯が2週間ほど前から冷たいものを飲むとしみるんです。特に朝起きた時がひどくて。",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "なるほど。冷たいものでしみるということですね。痛みはどの程度でしょうか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "ズキズキするような痛みではなくて、キーンとしみる感じです。でも最近は何もしなくても少し違和感があります。",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "分かりました。では診察させていただきますね。お口を大きく開けてください。",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "右上の第一大臼歯に深いう蝕を認めますね。歯髄に近い部分まで進行しているようです。打診痛はありませんが、冷水痛が陽性です。",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "やっぱり虫歯でしたか。どのくらい悪いんでしょうか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "かなり深い虫歯ですが、神経はまだ生きているようです。ただし、放置すると神経まで達してしまう可能性があります。",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "治療はどのようになりますか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "虫歯の部分を削って、コンポジットレジンという白い詰め物で修復します。1回の治療で完了予定です。",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "痛みはありますか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "局所麻酔をしますので、治療中の痛みはほとんどありません。治療後も通常は痛みは出ませんが、万が一痛みが続く場合は神経の治療が必要になることもあります。",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "分かりました。いつ頃治療していただけますか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "来週の火曜日、2月2日の午前中はいかがでしょうか？",
+      "timestamp": null
+    },
+    {
+      "speaker": "patient",
+      "speaker_name": "患者",
+      "text": "はい、お願いします。",
+      "timestamp": null
+    },
+    {
+      "speaker": "doctor",
+      "speaker_name": "医師",
+      "text": "それでは次回、CR充填を行います。治療時間は約1時間を予定しています。それまでは冷たいものは控えめにしてください。",
+      "timestamp": null
+    }
+  ],
+  "soap_record": {
+    "soap_id": "SOAP_814f2b1e",
+    "S": "おはようございます。実は、右上の奥歯が2週間ほど前から冷たいものを飲むとしみるんです。特に朝起きた時がひどくて。; ズキズキするような痛みではなくて、キーンとしみる感じです。でも最近は何もしなくても少し違和感があります。",
+    "O": "右上の第一大臼歯に深いう蝕を認めますね。歯髄に近い部分まで進行しているようです。打診痛はありませんが、冷水痛が陽性です。",
+    "A": "右上の第一大臼歯に深いう蝕を認めますね。歯髄に近い部分まで進行しているようです。打診痛はありませんが、冷水痛が陽性です。; かなり深い虫歯ですが、神経はまだ生きているようです。ただし、放置すると神経まで達してしまう可能性があります。",
+    "P": "虫歯の部分を削って、コンポジットレジンという白い詰め物で修復します。1回の治療で完了予定です。; 局所麻酔をしますので、治療中の痛みはほとんどありません。治療後も通常は痛みは出ませんが、万が一痛みが続く場合は神経の治療が必要になることもあります。; それでは次回、CR充填を行います。治療時間は約1時間を予定しています。それまでは冷たいものは控えめにしてください。",
+    "reviewed": 0,
+    "created_at": "2025-08-01 09:59:59"
+  }
+}
