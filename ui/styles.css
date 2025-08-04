@@ -8,14 +8,14 @@
 }
 
 :root {
-    /* フォーマル医療系カラーシステム */
-    --primary-color: #1f2937;
-    --primary-hover: #111827;
-    --secondary-color: #6b7280;
-    --success-color: #047857;
-    --warning-color: #d97706;
-    --error-color: #dc2626;
-    --info-color: #1f2937;
+    /* フォーマル医療系カラーシステム（コントラスト最適化） */
+    --primary-color: #0f172a;      /* 濃紺: 見出し/強調 */
+    --primary-hover: #0b1220;      /* さらに濃い */
+    --secondary-color: #475569;    /* 説明文など */
+    --success-color: #16a34a;      /* 成功: 明度と彩度を上げて白文字と高コントラスト */
+    --warning-color: #d97706;      /* 警告 */
+    --error-color: #dc2626;        /* エラー */
+    --info-color: #0ea5e9;         /* 情報: 青系（白文字前提のアクセント領域で使用） */
     
     /* プロフェッショナルグレースケール */
     --gray-50: #f9fafb;
@@ -24,10 +24,10 @@
     --gray-300: #d1d5db;
     --gray-400: #9ca3af;
     --gray-500: #6b7280;
-    --gray-600: #4b5563;
-    --gray-700: #374151;
+    --gray-600: #475569;  /* 少し濃く */
+    --gray-700: #334155;  /* 少し濃く */
     --gray-800: #1f2937;
-    --gray-900: #111827;
+    --gray-900: #0f172a;
     
     /* 控えめなシャドウ */
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
@@ -52,11 +52,11 @@
 
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    background: #f7f9fc; /* わずかに明るく */
-    color: #0f172a; /* 主要本文色をさらに濃く */
-    line-height: 1.7; /* 行間を拡大して読みやすく */
+    background: #f7f9fc; /* 明るい背景 */
+    color: #111827;      /* 本文は濃いグレーで確実に読める */
+    line-height: 1.7;
     min-height: 100vh;
-    font-size: 15px; /* ベースフォントサイズを1px拡大 */
+    font-size: 15px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
@@ -208,7 +208,7 @@ body {
 .card-header {
     padding: var(--spacing-lg);
     border-bottom: 1px solid var(--gray-200);
-    background: linear-gradient(180deg, #0e1628 0%, #0f172a 100%); /* ほんのりグラデで見出しを分離 */
+    background: #0f172a; /* 単色の濃色でテキスト白と最大コントラスト */
 }
 
 .card-header h2 {
@@ -224,9 +224,9 @@ body {
 }
 
 .card-header p {
-    color: #deebf7; /* さらに明るいテキストで背景と分離 */
+    color: #e5e7eb; /* 明るい灰で十分なコントラスト */
     margin: 0;
-    font-size: 1rem; /* わずかに大きく */
+    font-size: 1rem;
     line-height: 1.7;
     letter-spacing: 0.01em;
 }
@@ -376,11 +376,11 @@ body {
     gap: var(--spacing-md);
     justify-content: center;
     border-top: 1px solid var(--gray-200);
-    background: #ffffff; /* ボタン帯を白で分離してコントラストUP */
+    background: #ffffff;
 }
 
 .primary-btn {
-    background: #0ea5e9; /* 鮮やかブルー */
+    background: #2563eb; /* 明度を落とした青で白文字とのWCAGコントラスト確保 */
     color: #ffffff;
     border: none;
     padding: 12px 24px;
@@ -392,13 +392,13 @@ body {
     display: inline-flex;
     align-items: center;
     gap: var(--spacing-sm);
-    box-shadow: 0 6px 14px rgba(14,165,233,0.25);
+    box-shadow: 0 6px 14px rgba(37,99,235,0.25);
     letter-spacing: 0.02em;
     text-transform: none;
 }
 
 .primary-btn:hover:not(:disabled) {
-    background: var(--primary-hover);
+    background: #1d4ed8; /* 濃いめホバーで視認性UP */
     box-shadow: var(--shadow-md);
 }
 
@@ -432,8 +432,8 @@ body {
 }
 
 .info-btn {
-    background: #0ea5e9; /* 鮮やかな情報ボタン色 */
-    color: white;
+    background: #0ea5e9;
+    color: #ffffff;
     border: none;
     padding: var(--spacing-md) var(--spacing-lg);
     border-radius: var(--radius-md);
@@ -448,9 +448,9 @@ body {
 }
 
 .info-btn:hover {
-    background: #0284c7;
+    background: #0369a1; /* もう一段濃く */
     transform: translateY(-1px);
-    box-shadow: 0 8px 18px rgba(2,132,199,0.28);
+    box-shadow: 0 8px 18px rgba(3,105,161,0.28);
 }
 
 /* フォーマット情報パネル */
@@ -642,14 +642,12 @@ body {
 }
 
 .process-step.active {
-    background: var(--primary-color);
-    background-opacity: 0.1;
+    background: #eef2ff; /* 薄い背景で黒文字と両立 */
     border-left: 4px solid var(--primary-color);
 }
 
 .process-step.completed {
-    background: var(--success-color);
-    background-opacity: 0.1;
+    background: #ecfdf5; /* 成功: 薄いミントで文字は濃色のまま */
     border-left: 4px solid var(--success-color);
 }
 
@@ -734,7 +732,7 @@ body {
 
 .progress-fill {
     height: 100%;
-    background: linear-gradient(90deg, var(--primary-color) 0%, var(--success-color) 100%);
+    background: linear-gradient(90deg, #2563eb 0%, #16a34a 100%); /* 視認性高い配色に固定 */
     border-radius: var(--radius-sm);
     transition: width 0.5s ease;
     width: 0%;
@@ -742,8 +740,8 @@ body {
 
 .progress-text {
     text-align: center;
-    font-weight: 600;
-    color: var(--gray-700);
+    font-weight: 700;
+    color: #111827; /* 進捗%は濃色で常に読みやすく */
 }
 
 /* 結果グリッド */
@@ -766,7 +764,8 @@ body {
 }
 
 .soap-item {
-    background: var(--gray-50);
+    background: #ffffff; /* 白に変更して文字と十分なコントラスト */
+    border: 1px solid var(--gray-200);
     border-radius: var(--radius-md);
     padding: var(--spacing-lg);
 }
@@ -909,9 +908,9 @@ body {
 }
 
 .toggle-btn {
-    background: var(--gray-200);
-    color: var(--gray-700);
-    border: none;
+    background: #e2e8f0;
+    color: #0f172a; /* 文字を濃く */
+    border: 1px solid #cbd5e1;
     padding: var(--spacing-sm) var(--spacing-md);
     border-radius: var(--radius-sm);
     font-size: 0.875rem;
@@ -923,7 +922,7 @@ body {
 }
 
 .toggle-btn:hover {
-    background: var(--gray-300);
+    background: #cbd5e1;
 }
 
 .raw-data-content {
@@ -1051,7 +1050,7 @@ body {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: rgba(0, 0, 0, 0.75);
+    background: rgba(15, 23, 42, 0.85); /* 紺ベースにして白文字と高コントラスト */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1061,7 +1060,7 @@ body {
 
 .loading-content {
     text-align: center;
-    color: white;
+    color: #ffffff;
 }
 
 .loading-spinner {
